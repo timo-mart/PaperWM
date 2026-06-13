@@ -223,11 +223,11 @@ export function setupOverrides() {
             const direction = event.get_scroll_direction();
 
             if (direction === Clutter.ScrollDirection.UP) {
-                const tabPopup = Navigator.getActionDispatcher(Clutter.GrabState.KEYBOARD);
+                const tabPopup = Navigator.getActionDispatcher(Utils.DispatcherMode.KEYBOARD);
                 tabPopup.show(false, 'switch-global-left', Clutter.ModifierType.MOD4_MASK);
                 return Clutter.EVENT_STOP;
             } else if (direction === Clutter.ScrollDirection.DOWN) {
-                const tabPopup = Navigator.getActionDispatcher(Clutter.GrabState.KEYBOARD);
+                const tabPopup = Navigator.getActionDispatcher(Utils.DispatcherMode.KEYBOARD);
                 tabPopup.show(false, 'switch-global-right', Clutter.ModifierType.MOD4_MASK);
                 return Clutter.EVENT_STOP;
             }

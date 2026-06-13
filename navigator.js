@@ -72,6 +72,7 @@ class ActionDispatcher {
 
     constructor() {
         console.debug("#dispatch", "created");
+        this.mode = DispatcherMode.NONE;
         this.signals = new Utils.Signals();
         this.actor = Tiling.spaces.spaceContainer;
         this.actor.reactive = true;
